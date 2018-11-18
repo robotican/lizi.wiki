@@ -54,6 +54,6 @@ The IMU data is published through a [sensor_msgs/Imu](http://docs.ros.org/api/se
 The Battery data is published through a [sensor_msgs/BatteryState](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/BatteryState.html) message under the topic **/battery**.
   
   
-#### next: [Read and visualize your robot sensors](Lizi_sensors)  
+#### next: [Command your robot with simple motion commands](Lizi_Motion)  
 [Home](home)
 
