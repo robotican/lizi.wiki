@@ -18,4 +18,6 @@ If your computer already runs ubuntu 16.04 you can skip this step.
 ```
 * After setup is done, it will ask you to reboot in order to complete installation. After reboot, you should be ready to go.
 
-* If you wish to use the [Gazebo](http://gazebosim.org/) simulator, we recommend to download additional gazebo models from [here](https://github.com/robotican/gazebo_models). after you run the simulator for the first time, uncompress the file and copy all of it's content to: ~/.gazebo/models directory. this step is mandatory for running our demos.
+* If you wish to use the [Gazebo](http://gazebosim.org/) simulator, we recommend to download additional gazebo models from [here](https://github.com/robotican/gazebo_models). after you run the simulator for the first time, uncompress the file and copy all of it's content to: ~/.gazebo/models directory. this step is mandatory for running our demos.   
+  
+[Home](home)
