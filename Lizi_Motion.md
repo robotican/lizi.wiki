@@ -55,5 +55,5 @@ Your window should look like this:
 
 Now, play with the two sliders to steer the komodo2 robot.
 
-#### next: [Robot bring-up](Robot_real_World)
+#### next: [Remote monitoring and control](Lizi_remote)
 [Home](home)
