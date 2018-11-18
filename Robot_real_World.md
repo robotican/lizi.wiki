@@ -1,13 +1,14 @@
 # Robot Bring-Up
 
-When turning on the robot, first turn on the robot power supply using the main robot switch. Then turn on the Computer by pressing the button, which located near the main robot switch (one press is enough!). the indicator led will turn with solid magenta and the robot will perform some self tests and might move a bit. after the self tests ends, the indicator led should blink blue. if the led is blinking magenta - the battery is low. turn off the robot and charge it. if led is blinking red - there might be some problems. please refer the [Problem solving](problem_solving) for more information. 
- 
+When turning on the robot, first turn on the robot power supply using the main robot switch. Then turn on the Computer by pressing the button, which located near the main robot switch (one press is enough!). the indicator led will turn with solid magenta and the robot will perform some self tests and might move a bit. after the self tests ends, the indicator led should blink blue if it was finished successfully. if the led is blinking magenta - the battery is low. turn off the robot and charge it. if led is blinking red - there might be some problems. please refer the [Problem solving](problem_solving) for more information. 
+
+
 In order to bring up your robot launch your robot main launch file. Open a new terminal (Ctrl+Alt+t) and run:
 
 ```console
 $ roslaunch lizi lizi.launch
 ```
-Thats it, your robot is up!
+Thats it, your robot is up! if the self tests finished successfully and the launch file runs without errors the led indicator should be solid blue.
 
 By default not all sensors and capabilities are initiated with the above launch command. In order to select the sensors and capabilities you want to initiate you can add arguments to the above launch command.
 
