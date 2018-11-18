@@ -6,7 +6,7 @@ If your computer already runs ubuntu 16.04 you can skip this step.
 
 2. Install ROS Kinetic (Desktop-Full Install) - please refer this [link](http://wiki.ros.org/kinetic/Installation/Ubuntu) for installation instructions. If you already have ROS Kinetic you can skip this step.
 
-3. Install and configure your ROS environment - please refer to this link for instructions. If you already have a workspace and a configured environment you can skip this step.
+3. Install and configure your ROS environment - please refer [this](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) link for instructions. If you already have a workspace and a configured environment you can skip this step.
 
 4. Clone the Lizi repository into your catkin workspace and run the installation script:
 ```console
