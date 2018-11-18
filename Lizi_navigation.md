@@ -51,3 +51,6 @@ The map_saver program will save the map in the current folder, and will output t
 [amcl](http://wiki.ros.org/amcl) is a probabilistic localization system for a robot moving in 2D. It implements the adaptive (or KLD-sampling) Monte Carlo localization approach (as described by Dieter Fox), which uses a particle filter to track the pose of a robot against a known map.
 
 To see how **amcl** work with our robots refer to the first example in this page.
+  
+  
+[Home](home)
