@@ -7,7 +7,21 @@ Users who have not yet bought a robot from [RoboTiCan](https://www.robotican.net
 Lizi is fully compatible with ROS and support all of ROS capabilities such as [navigation](Navigation), [MoveIt!](http://moveit.ros.org), [ros control](ros_control) and much more.
 
 ## Tutorials
-[Tutorials](tutorials)
+1. [Installation](installation) -   
+This tutorial will cover the steps needed for installing the robot software on a new computer.
+2. [Robot bring-up](Robot_real_World) -   
+How to bring-up Lizi in real world.
+3. [Bring-up a robot in the Gazebo simulation environment](Lizi_Gazebo) -   
+Robot bring-up in the Gazebo simulation environment.
+4. [Read and visualize your robot sensors](Lizi_sensors) -   
+Read and visualize your robot sensors.
+5. [Command your robot with simple motion commands](Lizi_Motion) -   
+Command your robot with simple motion commands.  
+6. [Remote monitoring and control](Lizi_remote) -   
+Remote monitoring and control from a distance computer.  
+7. [Robot navigation](Lizi_navigation) -   
+Navigation with SLAM and localization algorithms
+
 
 ## Additional useful info
  * Common used Lizi ROS topics are listed [here](CommonUsedRosTopics)
