@@ -10,13 +10,14 @@ and then run the diagnostics tool:
 ```
 If you run the diagnostics when everything is OK the diagnostics tool should look like this:
 
-(the GPS sensor warning is because it doesn't have Fix).
+GPS sensor warning is normal - it is presented because it doesn't have Fix.
+
 * there are 3 status levels:
 1. OK
 2. Warning
 3. ERROR
 
-In case the tool reports some errors, please open issue in lizi's github [issue](https://github.com/robotican/lizi/issues) page.
+In case the tool reports errors, please open issue in lizi's github [issue](https://github.com/robotican/lizi/issues) page.
 
 
 [Home](home)
