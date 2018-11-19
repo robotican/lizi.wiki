@@ -12,10 +12,9 @@ If your computer already runs ubuntu 16.04 you can skip this step.
 ```console
   $ cd ~/Downloads
   $ tar -zxvf lizi-1.0.0.tar.gz
-  $ cp lizi-1.0.0 ~/catkin_ws/src
-  $ 
-  $ git clone https://github.com/robotican/komodo2.git
-  $ cd ~/catkin_ws/src/komodo2/komodo2
+  $ mv lizi-1.0.0 ~/catkin_ws/src/lizi
+  $ rm lizi-1.0.0.tar.gz  
+  $ cd ~/catkin_ws/src/lizi/lizi
   $ ./setup.sh
 ```
 * If no errors occurred during setup, a success message will be printed.
