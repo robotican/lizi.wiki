@@ -26,4 +26,4 @@ Navigation with SLAM and localization algorithms
 
 
 ## Additional useful info
- * Common used Lizi ROS topics are listed [here](CommonUsedRosTopics)
+ * Commonly used Lizi ROS topics are listed [here](CommonUsedRosTopics)
