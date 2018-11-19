@@ -16,9 +16,9 @@ If your computer already runs ubuntu 16.04 you can skip this step.
   $ cd ~/catkin_ws/src/komodo2/komodo2
   $ ./setup.sh
 ```
-* After setup is done, it will ask you to reboot in order to complete installation. After reboot, you should be ready to go.
+* If no errors occurred during setup, a success message will be printed.
 
-* If you wish to use the [Gazebo](http://gazebosim.org/) simulator, we recommend to download additional gazebo models from [here](https://github.com/robotican/gazebo_models). after you run the simulator for the first time, uncompress the file and copy all of it's content to: ~/.gazebo/models directory. this step is mandatory for running our demos.   
+* If you wish to use the [Gazebo](http://gazebosim.org/) simulator, we recommend to download additional gazebo models from [here](https://github.com/robotican/gazebo_models). Uncompress the file and copy all of it's content to: ~/.gazebo/models directory. This step is mandatory for running our demos.   
   
 #### next: [Robot bring-up](Robot_real_World)
 [Home](home)
