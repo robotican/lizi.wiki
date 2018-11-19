@@ -8,7 +8,7 @@ If your computer already runs ubuntu 16.04 you can skip this step.
 
 3. Install and configure your ROS environment - please refer [this](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) link for instructions. If you already have a workspace and a configured environment you can skip this step.
 
-4. download the latest release from [here](https://github.com/robotican/lizi/releases), and run the following commands: 
+4. download the latest release from [here](https://github.com/robotican/lizi/releases), and run the following commands for stand-alone PC: 
 ```console
   $ cd ~/Downloads
   $ tar -zxvf lizi-1.0.0.tar.gz
@@ -17,6 +17,12 @@ If your computer already runs ubuntu 16.04 you can skip this step.
   $ cd ~/catkin_ws/src/lizi/lizi
   $ ./setup.sh
 ```
+  or, if installing for lizi robot (real hardware), use hw argument:
+```console
+  $ ./setup.sh hw
+```
+* If installed on lizi robot, reboot after installation.
+
 * If no errors occurred during setup, a success message will be printed.
 
 * If you wish to use the [Gazebo](http://gazebosim.org/) simulator, we recommend to download additional gazebo models from [here](https://github.com/robotican/gazebo_models). Uncompress the file and copy all of it's content to: ~/.gazebo/models directory. This step is mandatory for running our demos.   
