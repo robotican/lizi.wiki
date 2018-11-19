@@ -4,7 +4,7 @@
 2. Turn on the computer by shortly pressing the PC button (below the main power switch). 
 3. Shortly after your press, the button indicator led will turn solid magenta and the robot will perform hardware self-test. 
 
-### Please note: after during the test the robot will slightly move forward. This is a normal part of the testing process. Please make sure there are no obstacles in front of the robot.
+#### Please note: during the test the robot will slightly move forward. This is a normal part of the testing process. Please make sure there are no obstacles in front of the robot.
 
 4. When self-test finishes, the indicator led should blink blue or magenta if the test finished successfully. If the led is blinking magenta, that means the battery is low. Connect the robot to the supplied charger. 
 
