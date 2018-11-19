@@ -1,16 +1,23 @@
 # Robot Bring-Up
 
-When turning on the robot, first turn on the robot power supply using the main robot switch. Then turn on the Computer by pressing the button, which located near the main robot switch (one press is enough!). the indicator led will turn with solid magenta and the robot will perform some self tests and might move a bit. after the self tests ends, the indicator led should blink blue if it was finished successfully. if the led is blinking magenta - the battery is low. turn off the robot and charge it. if led is blinking red - there might be some problems. please refer the [Problem solving](problem_solving) for more information. 
+1. Turn on the robot power supply using the main robot switch. 
+2. Turn on the computer by shortly pressing the PC button (below the main power switch). 
+3. Shortly after your press, the button indicator led will turn solid magenta and the robot will perform hardware self-test. 
 
+### Please note: after during the test the robot will slightly move forward. This is a normal part of the testing process. Please make sure there are no obstacles in front of the robot.
 
-In order to bring up your robot launch your robot main launch file. Open a new terminal (Ctrl+Alt+t) and run:
+4. When self-test finishes, the indicator led should blink blue or magenta if the test finished successfully. If the led is blinking magenta, that means the battery is low. Connect the robot to the supplied charger. 
+
+If led blink red, the test failed and errors were found. Please refer the [Problem solving](problem_solving) for more information. 
+
+In order to bring up your robot, Open a new terminal (Ctrl+Alt+t) and run:
 
 ```console
 $ roslaunch lizi lizi.launch
 ```
-Thats it, your robot is up! if the self tests finished successfully and the launch file runs without errors the led indicator should be solid blue.
+That's it, your robot is up! If the self-test finished successfully and the launch file runs without errors the led indicator should be solid blue, and a message saying "hardware ok" will be printed on the screen.
 
-By default not all sensors and capabilities are initiated with the above launch command. In order to select the sensors and capabilities you want to initiate you can add arguments to the above launch command.
+By default, not all sensors and capabilities are enabled with the above launch command. In order to select the sensors and capabilities, you want to enable you can add arguments to the above launch command.
 
 ### Sensors
  **_lidar_** – launch front 2d LIDAR.  
