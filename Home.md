@@ -6,6 +6,8 @@ Users who have not yet bought a robot from [RoboTiCan](https://www.robotican.net
 
 Lizi is fully compatible with ROS and support all of ROS capabilities such as [navigation](Lizi_navigation), [MoveIt!](http://moveit.ros.org), [ros control](http://wiki.ros.org/ros_control) and much more.
 
+![LiziPic](https://robotican.co/wp-content/uploads/2018/11/IMG_20181113_095553_01.png)
+
 ## Tutorials
 1. [Installation](installation) -   
 This tutorial will cover the steps needed for installing the robot software on a new computer.
