@@ -8,10 +8,12 @@ If your computer already runs ubuntu 16.04 you can skip this step.
 
 3. Install and configure your ROS environment - please refer [this](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) link for instructions. If you already have a workspace and a configured environment you can skip this step.
 
-4. Clone the Lizi repository into your catkin workspace and run the installation script:
+4. download the latest release from [here](https://github.com/robotican/lizi/releases), and run the following commands: 
 ```console
-  $ sudo apt-get update
-  $ cd ~/catkin_ws/src
+  $ cd ~/Downloads
+  $ tar -zxvf lizi-1.0.0.tar.gz
+  $ cp lizi-1.0.0 ~/catkin_ws/src
+  $ 
   $ git clone https://github.com/robotican/komodo2.git
   $ cd ~/catkin_ws/src/komodo2/komodo2
   $ ./setup.sh
