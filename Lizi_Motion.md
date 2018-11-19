@@ -46,14 +46,15 @@ From the upper toolbar, select Plugins->Robot Tools->Robot Steering.
 
 Enter the **/mobile_base_controller/cmd_vel**, topic at the top text box.
 
-Your window should look like this:
+Your window should look like this:  
+  
+![RobotSteering](https://robotican.co/wp-content/uploads/2018/11/robot-streering.png)
+  
+  
+  
 
 
-
-
-
-
-Now, play with the two sliders to steer the komodo2 robot.
+Now, play with the two sliders to steer the lizi robot.
 
 #### next: [Remote monitoring and control](Lizi_remote)
 [Home](home)
