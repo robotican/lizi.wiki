@@ -6,10 +6,10 @@ run lizi basic launch:
 ```
 and then run the diagnostics tool:
 ```console
-  $ rosrun rqt_robot_monitor rqt_robot_monitor.
+  $ rosrun rqt_robot_monitor rqt_robot_monitor
 ```
 If you run the diagnostics when everything is OK the diagnostics tool should look like this:
-
+![diagnostics](https://robotican.co/wp-content/uploads/2018/11/Capture.png)  
 GPS sensor warning is normal - it is presented because it doesn't have Fix.
 
 * there are 3 status levels:
