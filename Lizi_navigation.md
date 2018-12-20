@@ -15,12 +15,11 @@ The **move_base** package provides an implementation of an action (see the [acti
 To understand how to work with graphical interface, launch the simulated demo of **amcl**. To do that, open a new terminal and type the following:
 
 ```
-$ roslaunch lizi lizi.launch gazebo:=true lidar:=true amcl:=true have_map:=true map:="`rospack find lizi_navigation`/maps/home.yaml" world_name:="`<Path_to_your_wrold_file>" move_base:=true
+$ roslaunch lizi lizi.launch gazebo:=true lidar:=true move_base:=true amcl:=true have_map:=true map:="`rospack find lizi_navigation`/maps/home.yaml" world:="`rospack find lizi_navigation`/world/home.world"
 ```
 Open a new terminal and write the following to launch the Rviz interface:
 
- rosrun rviz rviz -d `rospack find lizi_navigation`/rviz/amcl.rviz
-The launch contain the following packages:
+```$ rviz ```
 
 1. Move base. (For planning the path to the goal and moving the robot)
 2. Gazebo with lizi model.
